@@ -161,31 +161,9 @@ For the most up-to-date information about supported Python versions, visit:
 - [Official Python Downloads](https://www.python.org/downloads/)
 - [Python Version Status](https://devguide.python.org/versions/)
 
+Most modern Windows computers use the 64-bit (x86-64) installer. Once it has downloaded, proceed to Step 5.
 
-### Windows Installation Options
-
-Depending on the Python version, the official website may offer different installation options:
-
-- The Python Install Manager
-- A traditional standalone Windows installer
-
-For simplicity, this tutorial demonstrates the traditional standalone Windows installer, where available.
-
-Select the appropriate Windows installer for your computer. Most modern Windows computers use the 64-bit (x86-64) installer.
-
-Once the installer has been downloaded, proceed to Step 5.
-
-
-**Note:** The appearance of the Python download page and installation process may change over time as Python continues to evolve.
-
-As an experienced Python developer, I sometimes find myself using a version of Python that is two or three releases behind the latest version, occasionally approaching or even reaching its end-of-life. This is not uncommon, particularly when working with established projects and third-party packages.
-
-You do not need to install every new Python release as soon as it becomes available. Many existing Python programs continue to function across multiple Python versions with little or no modification.
-
-However, it is generally recommended to use a supported Python version to ensure continued access to security updates, bug fixes, and compatibility with newer packages.
-
-The important takeaway is that Python is a living, continuously evolving programming language and software ecosystem. You do not need to constantly upgrade Python to use it effectively.
-
+As an experienced Python developer, I sometimes use a version two or three releases behind the latest. You do not need to upgrade constantly, but try to stay on a supported version.
 ---
 
 ## Step 5: Install Python
