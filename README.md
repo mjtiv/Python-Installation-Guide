@@ -656,13 +656,14 @@ Thank you for reading, and happy learning!
 ---
 
 <p align="center">
-  <img src="Images/Overwhelmed%20Between%20Law%20and%20Code.png" alt="The challenges of learning Civil Procedure and Python programming" width="800">
+  <em>Whether you are learning Civil Procedure or Python, everyone starts somewhere. Learning something new takes time, patience, practice, and occasionally a sense of humor.</em>
 </p>
 
 <p align="center">
-  <em>Whether you are learning Civil Procedure or Python, everyone starts somewhere. Learning something new takes time, patience, practice, and occasionally a sense of humor.</em>
+  <strong>When in doubt, the answer is either 42 or the Fourteenth Amendment.</strong>
 </p>
 
 <p align="center">
   <sub>AI-generated illustration created for this tutorial.</sub>
 </p>
+
