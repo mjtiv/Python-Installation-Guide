@@ -230,6 +230,94 @@ You are now ready to install Python packages and run Python programs.
 
 ---
 
+## Step 7: Run Your First Python Script
+
+Now that Python is installed, let's verify that your computer can successfully execute a Python script.
+
+Python scripts are typically saved as files with the `.py` file extension.
+
+For this tutorial, a simple Python script named `test.py` has been provided.
+
+### Download the Test Script
+
+Download the following file from this repository:
+
+**[test.py](test.py)**
+
+Click the file and use the **Download raw file** button to save it to your computer.
+
+For simplicity, save the file in your Windows Downloads folder.
+
+### Understanding the Python Script
+
+The `test.py` file contains the following Python code:
+
+```python
+print ("Hello World... It depends...")
+```
+
+The `print()` function instructs Python to display a message on the screen.
+
+This script does not require any additional Python packages or modules.
+
+### Navigate to the Downloads Folder
+
+Open Windows PowerShell and enter the following command:
+
+```powershell
+cd "$HOME\Downloads"
+```
+
+The `cd` command stands for **change directory**. It allows you to navigate between folders on your computer.
+
+To view the files in your current folder, enter:
+
+```powershell
+dir
+```
+
+Verify that `test.py` appears in the list of files.
+
+If you saved the file in a different folder, navigate to that folder instead.
+
+### Run the Python Script
+
+Enter the following command into PowerShell:
+
+```powershell
+python test.py
+```
+
+Press **Enter** to execute the script.
+
+You should see the following output:
+
+```text
+Hello World... It depends...
+```
+
+If your computer uses the `py` command instead of `python`, you can also execute the script using:
+
+```powershell
+py test.py
+```
+
+**Congratulations! You have successfully executed your first Python script.**
+
+You have now verified that:
+
+- Python is installed on your computer.
+- Python is accessible through Windows PowerShell.
+- You can navigate to a folder containing a Python script.
+- You can execute a Python script and view its output.
+
+You do not need to understand how to write Python code to execute existing Python programs.
+
+In the following sections, we will explore how to install additional Python packages and modules that provide more advanced functionality.
+
+---
+
+
 ## Additional Resources
 
 - [Official Python Website](https://www.python.org/)
