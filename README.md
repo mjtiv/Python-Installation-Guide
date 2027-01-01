@@ -134,7 +134,7 @@ Python generally maintains backward compatibility, meaning that many scripts wri
 
 However, compatibility is not guaranteed. Occasionally, changes to Python or its third-party packages may require minor adjustments to older programs.
 
-<img src="Images/Python_Release_Lifecycle.webp" alt="Python release versions and their support lifecycles" width="850">
+<img src="Images/Python_Release_Lifecycle.png" alt="Python release versions and their support lifecycles" width="850">
 
 *Example of the Python release and support lifecycle. This information changes over time as new versions are released.*
 
