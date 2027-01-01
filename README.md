@@ -1,2 +1,202 @@
-# Python-Installation-Guide
-A beginner-friendly, step-by-step guide to installing Python, using Windows PowerShell, installing packages with pip, managing dependencies, and running Python scripts. No prior programming experience required.
+
+# Python Installation Guide for Windows
+
+A beginner-friendly, step-by-step guide to installing Python, using Windows PowerShell, installing packages with pip, managing dependencies, and running Python scripts.
+
+**No prior programming experience is required.**
+
+## Introduction
+
+Python is a free, widely used programming language that supports a variety of applications, including:
+
+- Artificial intelligence (AI)
+- Data analysis
+- Scientific research
+- Automation
+- Text-to-speech applications
+- Legal and document processing
+- General-purpose software development
+
+You do not need to know how to write Python code to use many existing Python programs.
+
+The purpose of this guide is to help individuals with little or no programming experience install Python, install the necessary packages, and run existing Python scripts on a Windows computer.
+
+This tutorial uses **Windows PowerShell**, which comes preinstalled on standard Windows 10 and Windows 11 computers. No additional programming environment or terminal software is required.
+
+---
+
+## Step 1: Locate Windows PowerShell
+
+Windows PowerShell is a command-line application that allows users to execute commands, install Python packages, and run Python scripts.
+
+To locate Windows PowerShell:
+
+1. Click the Windows Start button or Search icon.
+2. Type `PowerShell` into the search bar.
+3. Select **Windows PowerShell**.
+
+<img src="Images/How_to_Find_Powershell_Image.webp" alt="Locating Windows PowerShell using Windows Search" width="550">
+
+You generally do not need to select **Run as Administrator** for the commands covered in this tutorial.
+
+---
+
+## Step 2: Open Windows PowerShell
+
+After opening Windows PowerShell, a command-line window should appear similar to the image below.
+
+<img src="Images/Powershell_Image.webp" alt="Windows PowerShell command-line window" width="600">
+
+The appearance of PowerShell may vary depending on your Windows version and system settings.
+
+You may see a prompt similar to:
+
+```powershell
+PS C:\Users\YourName>
+```
+
+This indicates that PowerShell is ready to accept commands.
+
+Commands can be typed manually or copied and pasted directly into the PowerShell window. Press **Enter** to execute a command.
+
+---
+
+## Step 3: Check Whether Python Is Already Installed
+
+Before installing Python, check whether it is already available on your computer.
+
+Enter the following command into PowerShell:
+
+```powershell
+python --version
+```
+
+<img src="Images/Check_Python_Version.webp" alt="Command to check the installed Python version" width="700">
+
+If Python is installed and configured correctly, PowerShell should display a version number similar to the following:
+
+<img src="Images/Python_Version_Output.webp" alt="Example of a successfully installed Python version" width="700">
+
+For example:
+
+```text
+Python 3.13.5
+```
+
+Your Python version may differ from the example shown above.
+
+If Python is already installed, you may skip the installation steps below, provided your installed version is compatible with the program you intend to run.
+
+If Python is not recognized, or Windows opens the Microsoft Store instead, proceed to Step 4.
+
+---
+
+## Step 4: Download Python
+
+Python is free to download and install.
+
+Visit the official Python website:
+
+**https://www.python.org/downloads/**
+
+<img src="Images/Python_Homepage.webp" alt="Official Python download website" width="850">
+
+The Python website provides installation options for Windows, macOS, and Linux.
+
+For this tutorial, select the appropriate Windows installation option.
+
+### Which Python Version Should I Install?
+
+If the Python program you intend to run specifies a particular Python version, follow the requirements provided by that program.
+
+Otherwise, select a stable, supported Python 3 release.
+
+Avoid pre-release or experimental versions unless they are specifically required.
+
+### Windows Installation Options
+
+Depending on the Python version, the website may offer:
+
+- The Python Install Manager
+- A traditional standalone Windows installer
+
+The following installation screenshot demonstrates the traditional standalone installer.
+
+If you use the Python Install Manager instead, follow its installation prompts. After installing the manager, you can install a Python runtime from PowerShell using:
+
+```powershell
+py install
+```
+
+---
+
+## Step 5: Install Python
+
+If you downloaded the traditional standalone Windows installer, locate the downloaded installation file and double-click it.
+
+The Python installation window should appear similar to the image below.
+
+<img src="Images/Installing_Python_Important_CheckMark.webp" alt="Python installer showing the Add Python to PATH checkbox and Install Now option" width="650">
+
+### IMPORTANT: Add Python to PATH
+
+Before clicking **Install Now**, make sure the following checkbox is selected:
+
+**Add python.exe to PATH**
+
+This setting allows Windows PowerShell to locate and execute Python without requiring you to manually enter its installation directory.
+
+1. Select the **Add python.exe to PATH** checkbox.
+2. Click **Install Now**.
+3. Wait for the installation to complete.
+4. Close the installation window.
+
+The exact wording and appearance of the installer may vary depending on the Python version.
+
+**Note:** The Python Install Manager uses a different installation process and may not display this checkbox.
+
+---
+
+## Step 6: Verify Python Installation
+
+After completing the installation, close any previously opened PowerShell windows and open a new Windows PowerShell window.
+
+This allows PowerShell to recognize updated system settings.
+
+Enter the following command:
+
+```powershell
+python --version
+```
+
+You should see an output similar to:
+
+```text
+Python 3.13.5
+```
+
+If the `python` command does not work, try:
+
+```powershell
+py --version
+```
+
+If either command displays an installed Python version, Python is accessible through PowerShell.
+
+**Congratulations! You have successfully installed Python on your Windows computer.**
+
+You are now ready to install Python packages and run Python programs.
+
+---
+
+## Additional Resources
+
+- [Official Python Website](https://www.python.org/)
+- [Python Downloads](https://www.python.org/downloads/)
+- [Official Python Documentation](https://docs.python.org/3/)
+- [Python Package Index (PyPI)](https://pypi.org/)
+- [Microsoft PowerShell Documentation](https://learn.microsoft.com/en-us/powershell/)
+
+---
+
+*This guide is intended as an introductory educational resource for individuals with little or no programming experience. Screenshots, installation procedures, and software versions may change over time.*
