@@ -650,7 +650,7 @@ Questions, suggestions, corrections, and recommendations for improving this tuto
 ---
 
 <p align="center">
-  <img src="Images/Civil_Procedure_vs_Coding.png" alt="The challenges of learning Civil Procedure and Python programming" width="800">
+  <img src="Images/Overwhelmed Between Law and Code.png" alt="The challenges of learning Civil Procedure and Python programming" width="800">
 </p>
 
 <p align="center">
