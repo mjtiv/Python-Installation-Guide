@@ -23,6 +23,13 @@ The purpose of this guide is to help individuals with little or no programming e
 
 This tutorial uses **Windows PowerShell**, which comes preinstalled on standard Windows 10 and Windows 11 computers. No additional programming environment or terminal software is required.
 
+**Fun Fact:** The Python programming language was not named after the snake! Its creator, Guido van Rossum, named it after *Monty Python's Flying Circus*, a British comedy television series that originally aired from 1969 to 1974.
+
+If you have never experienced Monty Python's humor, I highly recommend watching *Monty Python and the Holy Grail* (1975), a classic comedy that follows King Arthur and his knights on their rather unconventional quest for the Holy Grail.
+
+Programming does not always have to be serious!
+
+
 ---
 
 ## Step 1: Locate Windows PowerShell
