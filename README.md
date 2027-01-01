@@ -118,6 +118,10 @@ For this tutorial, we will use the traditional standalone Windows installer rath
 
 **Important:** Select the standalone installer link, not the yellow Python Install Manager button.
 
+**Future Installation Changes:** The traditional standalone Windows installer is expected to be discontinued starting with Python 3.16, with the Python Install Manager becoming the standard installation method.
+
+For current installation instructions, consult the [Official Python Documentation](https://docs.python.org/3/using/windows.html).
+
 The Python version displayed in the screenshot is an example. The version available for download may change as new Python releases become available.
 
 If the standalone installer is not displayed, visit the [Python Releases for Windows](https://www.python.org/downloads/windows/) page to locate an appropriate installer, where available.
@@ -164,6 +168,7 @@ For the most up-to-date information about supported Python versions, visit:
 Most modern Windows computers use the 64-bit (x86-64) installer. Once it has downloaded, proceed to Step 5.
 
 As an experienced Python developer, I sometimes use a version two or three releases behind the latest. You do not need to upgrade constantly, but try to stay on a supported version.
+
 ---
 
 ## Step 5: Install Python
