@@ -656,6 +656,10 @@ Thank you for reading, and happy learning!
 ---
 
 <p align="center">
+  <img src="Images/Overwhelmed%20Between%20Law%20and%20Code.png" alt="The challenges of learning Civil Procedure and Python programming" width="800">
+</p>
+
+<p align="center">
   <em>Whether you are learning Civil Procedure or Python, everyone starts somewhere. Learning something new takes time, patience, practice, and occasionally a sense of humor.</em>
 </p>
 
