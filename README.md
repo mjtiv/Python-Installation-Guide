@@ -577,3 +577,39 @@ Python is a powerful tool, but executable code should always be handled responsi
 ---
 
 *This guide is intended as an introductory educational resource for individuals with little or no programming experience. Screenshots, installation procedures, and software versions may change over time.*
+
+---
+
+## AI Assistance and Acknowledgment
+
+This tutorial was developed with the assistance of artificial intelligence (AI), combined with my own experience in Python programming, software development, and scientific computing.
+
+AI was used to assist with organizing the tutorial, drafting explanations, identifying commonly used Python and pip commands, and improving accessibility for individuals with little or no programming experience.
+
+Even as an experienced Python developer, I learned additional information while creating this tutorial, including useful pip commands, package management options, and changes to the Python installation process.
+
+This illustrates how AI can complement existing knowledge and experience, rather than simply replace them. Regardless of our level of expertise, there is always an opportunity to learn something new.
+
+While care has been taken to provide accurate information, Python and its associated software ecosystem continue to evolve. Readers are encouraged to consult official documentation when necessary.
+
+---
+
+## Author and Contact Information
+
+**M. Joseph Tomlinson IV, Ph.D.**
+
+My professional interests include bioinformatics, scientific computing, artificial intelligence, software development, intellectual property, and the practical application of technology across different disciplines.
+
+This tutorial was created to help lower the technical barriers associated with using Python-based software, particularly for individuals without a programming background.
+
+Questions, suggestions, corrections, and recommendations for improving this tutorial are welcome.
+
+- **GitHub:** [github.com/mjtiv](https://github.com/mjtiv)
+- **Email:** mjtiv@udel.edu
+- **LinkedIn:** (https://www.linkedin.com/in/m-joseph-tomlinson-iv-ph-d-14373b78/)
+
+Users are also welcome to submit an issue through this GitHub repository if they encounter errors or identify information that needs updating.
+
+Thank you for reading, and happy learning!
+
+
