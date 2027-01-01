@@ -646,6 +646,22 @@ Questions, suggestions, corrections, and recommendations for improving this tuto
 
 - **GitHub:** [github.com/mjtiv](https://github.com/mjtiv)
 - **Email:** mjtiv@udel.edu
+
+---
+
+<p align="center">
+  <img src="Images/Civil_Procedure_vs_Coding.png" alt="The challenges of learning Civil Procedure and Python programming" width="800">
+</p>
+
+<p align="center">
+  <em>Whether you are learning Civil Procedure or Python, everyone starts somewhere. Learning something new takes time, patience, practice, and occasionally a sense of humor.</em>
+</p>
+
+<p align="center">
+  <sub>AI-generated illustration created for this tutorial.</sub>
+</p>
+
+
 - **LinkedIn:** (https://www.linkedin.com/in/m-joseph-tomlinson-iv-ph-d-14373b78/)
 
 Users are also welcome to submit an issue through this GitHub repository if they encounter errors or identify information that needs updating.
