@@ -245,6 +245,36 @@ If either command displays an installed Python version, Python is accessible thr
 
 You are now ready to install Python packages and run Python programs.
 
+### Troubleshooting: Python Is Not Recognized
+
+If neither `python --version` nor `py --version` works, Python may not have been installed correctly, or Windows may not know where to locate the Python executable.
+
+One common cause is forgetting to select the **Add python.exe to PATH** checkbox during installation.
+
+If you used the traditional standalone Windows installer:
+
+1. Locate and run the original Python installer again.
+2. Select **Modify**.
+3. Click **Next** to access the advanced installation options.
+4. Select **Add Python to environment variables**.
+5. Complete the installation process.
+6. Close all previously opened PowerShell windows.
+7. Open a new Windows PowerShell window.
+
+Try the following command again:
+
+```powershell
+python --version
+```
+
+If Python displays a version number, the issue has been resolved.
+
+If Python is still not recognized, consider restarting your computer or reinstalling Python using the instructions in Step 5.
+
+**Note:** The exact wording and available options may vary depending on your Python version and installation method.
+
+
+
 ---
 
 ## Step 7: Run Your First Python Script
