@@ -107,11 +107,42 @@ For this tutorial, select the appropriate Windows installation option.
 
 ### Which Python Version Should I Install?
 
-If the Python program you intend to run specifies a particular Python version, follow the requirements provided by that program.
+Python is a continuously evolving programming language. New versions are released regularly to introduce features, improve performance, address security vulnerabilities, and fix software bugs.
 
-Otherwise, select a stable, supported Python 3 release.
+Python generally maintains backward compatibility, meaning that many scripts written for earlier versions of Python 3 will continue to work on newer versions with little or no modification.
 
-Avoid pre-release or experimental versions unless they are specifically required.
+However, compatibility is not guaranteed. Occasionally, changes to Python or its third-party packages may require minor adjustments to older programs.
+
+<img src="Images/Python_Release_Lifecycle.webp" alt="Python release versions and their support lifecycles" width="850">
+
+*Example of the Python release and support lifecycle. This information changes over time as new versions are released.*
+
+#### Understanding Python Release Status
+
+| Release Status | Description |
+|---|---|
+| Feature | A future version currently under development. |
+| Bugfix | A stable release receiving bug fixes and security updates. |
+| Security | An older release primarily receiving security updates. |
+| End-of-life | A release that no longer receives official updates or security fixes. |
+
+#### General Recommendations
+
+- If a Python program specifies a particular Python version, follow the developer's recommendations.
+- Otherwise, select a stable, supported version of Python 3.
+- Avoid experimental or pre-release versions unless specifically required.
+- Avoid unsupported versions when possible.
+- Be aware that some third-party packages may not immediately support the newest Python release.
+- You do not need to upgrade Python every time a new version becomes available.
+
+For most users, a recent, stable version of Python 3 will be sufficient to run a wide variety of existing Python programs.
+
+Python is a living and evolving software ecosystem. Although newer releases are generally designed to maintain compatibility with existing Python 3 code, occasional compatibility issues are a normal part of software development.
+
+For the most up-to-date information about supported Python versions, visit:
+
+- [Official Python Downloads](https://www.python.org/downloads/)
+- [Python Version Status](https://devguide.python.org/versions/)
 
 ### Windows Installation Options
 
