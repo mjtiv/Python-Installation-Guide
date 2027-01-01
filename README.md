@@ -634,6 +634,7 @@ While care has been taken to provide accurate information, Python and its associ
 
 ---
 
+
 ## Author and Contact Information
 
 **M. Joseph Tomlinson IV, Ph.D.**
@@ -645,12 +646,17 @@ This tutorial was created to help lower the technical barriers associated with u
 Questions, suggestions, corrections, and recommendations for improving this tutorial are welcome.
 
 - **GitHub:** [github.com/mjtiv](https://github.com/mjtiv)
-- **Email:** mjtiv@udel.edu
+- **Email:** [mjtiv@udel.edu](mailto:mjtiv@udel.edu)
+- **LinkedIn:** [M. Joseph Tomlinson IV, Ph.D.](https://www.linkedin.com/in/m-joseph-tomlinson-iv-ph-d-14373b78/)
+
+Users are also welcome to submit an issue through this GitHub repository if they encounter errors or identify information that needs updating.
+
+Thank you for reading, and happy learning!
 
 ---
 
 <p align="center">
-  <img src="Images/Overwhelmed Between Law and Code.png" alt="The challenges of learning Civil Procedure and Python programming" width="800">
+  <img src="Images/Overwhelmed%20Between%20Law%20and%20Code.png" alt="The challenges of learning Civil Procedure and Python programming" width="800">
 </p>
 
 <p align="center">
@@ -660,12 +666,3 @@ Questions, suggestions, corrections, and recommendations for improving this tuto
 <p align="center">
   <sub>AI-generated illustration created for this tutorial.</sub>
 </p>
-
-
-- **LinkedIn:** (https://www.linkedin.com/in/m-joseph-tomlinson-iv-ph-d-14373b78/)
-
-Users are also welcome to submit an issue through this GitHub repository if they encounter errors or identify information that needs updating.
-
-Thank you for reading, and happy learning!
-
-
