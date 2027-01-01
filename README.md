@@ -617,6 +617,13 @@ While care has been taken to provide accurate information, Python and its associ
 
 ---
 
+## License
+
+© 2026 M. Joseph Tomlinson IV. Except where noted, this tutorial is licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). You are free to share and adapt it, including for commercial use, as long as you give appropriate credit.
+
+Screenshots, logos, and trademarks belong to their respective owners and are not covered by this license.
+
+---
 
 ## Author and Contact Information
 
