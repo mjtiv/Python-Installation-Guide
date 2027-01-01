@@ -144,20 +144,21 @@ For the most up-to-date information about supported Python versions, visit:
 - [Official Python Downloads](https://www.python.org/downloads/)
 - [Python Version Status](https://devguide.python.org/versions/)
 
+
 ### Windows Installation Options
 
-Depending on the Python version, the website may offer:
+Depending on the Python version, the official website may offer different installation options:
 
 - The Python Install Manager
 - A traditional standalone Windows installer
 
-The following installation screenshot demonstrates the traditional standalone installer.
+For simplicity, this tutorial demonstrates the traditional standalone Windows installer, where available.
 
-If you use the Python Install Manager instead, follow its installation prompts. After installing the manager, you can install a Python runtime from PowerShell using:
+Select the appropriate Windows installer for your computer. Most modern Windows computers use the 64-bit (x86-64) installer.
 
-```powershell
-py install
-```
+Once the installer has been downloaded, proceed to Step 5.
+
+**Note:** The appearance of the Python download page and installation process may change over time as Python continues to evolve.
 
 ---
 
