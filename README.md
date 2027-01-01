@@ -35,7 +35,7 @@ To locate Windows PowerShell:
 2. Type `PowerShell` into the search bar.
 3. Select **Windows PowerShell**.
 
-<img src="Images/How_to_Find_Powershell_Image.webp" alt="Locating Windows PowerShell using Windows Search" width="550">
+<img src="Images/How_to_Find_Powershell_Image.png" alt="Locating Windows PowerShell using Windows Search" width="550">
 
 You generally do not need to select **Run as Administrator** for the commands covered in this tutorial.
 
