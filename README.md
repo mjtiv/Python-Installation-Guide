@@ -45,7 +45,7 @@ You generally do not need to select **Run as Administrator** for the commands co
 
 After opening Windows PowerShell, a command-line window should appear similar to the image below.
 
-<img src="Images/Powershell_Image.webp" alt="Windows PowerShell command-line window" width="600">
+<img src="Images/Powershell_Image.png" alt="Windows PowerShell command-line window" width="600">
 
 The appearance of PowerShell may vary depending on your Windows version and system settings.
 
@@ -71,11 +71,11 @@ Enter the following command into PowerShell:
 python --version
 ```
 
-<img src="Images/Check_Python_Version.webp" alt="Command to check the installed Python version" width="700">
+<img src="Images/Check_Python_Version.png" alt="Command to check the installed Python version" width="700">
 
 If Python is installed and configured correctly, PowerShell should display a version number similar to the following:
 
-<img src="Images/Python_Version_Output.webp" alt="Example of a successfully installed Python version" width="700">
+<img src="Images/Python_Version_Output.png" alt="Example of a successfully installed Python version" width="700">
 
 For example:
 
@@ -99,7 +99,7 @@ Visit the official Python website:
 
 **https://www.python.org/downloads/**
 
-<img src="Images/Python_Homepage.webp" alt="Official Python download website" width="850">
+<img src="Images/Python_Homepage.png" alt="Official Python download website" width="850">
 
 The Python website provides installation options for Windows, macOS, and Linux.
 
@@ -136,7 +136,7 @@ If you downloaded the traditional standalone Windows installer, locate the downl
 
 The Python installation window should appear similar to the image below.
 
-<img src="Images/Installing_Python_Important_CheckMark.webp" alt="Python installer showing the Add Python to PATH checkbox and Install Now option" width="650">
+<img src="Images/Installing_Python_Important_CheckMark.png" alt="Python installer showing the Add Python to PATH checkbox and Install Now option" width="650">
 
 ### IMPORTANT: Add Python to PATH
 
