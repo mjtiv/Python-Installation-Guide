@@ -317,6 +317,247 @@ In the following sections, we will explore how to install additional Python pack
 
 ---
 
+## Step 8: Installing Python Packages Using pip
+
+Python includes many built-in features. However, more advanced Python programs often require additional packages (sometimes referred to as libraries or modules) to perform specific tasks.
+
+For example:
+
+| Package | Common Use |
+|---|---|
+| `requests` | Accessing websites and online services |
+| `pandas` | Working with tables and datasets |
+| `numpy` | Numerical and scientific calculations |
+| `matplotlib` | Creating graphs and visualizations |
+| `openpyxl` | Reading and writing Excel files |
+| `gTTS` | Converting text into speech |
+| `beautifulsoup4` | Extracting information from websites |
+
+These packages can be installed using **pip**, Python's package installer.
+
+### Verify pip Is Installed
+
+Pip is generally included with standard Python installations.
+
+To verify that pip is available, open Windows PowerShell and enter:
+
+```powershell
+python -m pip --version
+```
+
+If pip is installed, PowerShell will display its version and installation location.
+
+### Install a Python Package
+
+To install a package, use the following command:
+
+```powershell
+python -m pip install requests
+```
+
+This command downloads and installs the `requests` package and any required dependencies.
+
+An internet connection is generally required when installing packages.
+
+### Install Multiple Python Packages
+
+Multiple packages can be installed using a single command:
+
+```powershell
+python -m pip install requests pandas numpy
+```
+
+You do not need to install every package listed in this tutorial. Only install the packages required by the Python program you intend to run.
+
+### Using pip Directly
+
+You may also encounter installation instructions written as:
+
+```powershell
+pip install requests
+```
+
+Both approaches are commonly used. However, this tutorial primarily uses `python -m pip` because it helps ensure that packages are installed for the Python interpreter being used.
+
+If your computer uses `py` instead of `python`, you can use:
+
+```powershell
+py -m pip install requests
+```
+
+---
+
+## Step 9: Common pip Commands and Installing Requirements
+
+The following commands are commonly used when working with Python packages.
+
+### Update pip
+
+```powershell
+python -m pip install --upgrade pip
+```
+
+### View Installed Packages
+
+```powershell
+python -m pip list
+```
+
+This displays the Python packages currently installed in the active Python environment and their version numbers.
+
+### View Information About a Specific Package
+
+```powershell
+python -m pip show requests
+```
+
+### Update an Existing Package
+
+```powershell
+python -m pip install --upgrade requests
+```
+
+### Uninstall a Package
+
+```powershell
+python -m pip uninstall requests
+```
+
+### Install Packages from a requirements.txt File
+
+Many Python projects on GitHub include a file named `requirements.txt`.
+
+This file contains a list of Python packages required to run the program. It may also specify particular package versions to maintain compatibility.
+
+An example `requirements.txt` file might contain:
+
+```text
+requests
+pandas
+numpy
+```
+
+Rather than installing each package individually, you can install all the required packages using a single command.
+
+First, navigate to the folder containing the `requirements.txt` file using PowerShell.
+
+Then execute:
+
+```powershell
+python -m pip install -r requirements.txt
+```
+
+Pip will read the file and install the listed packages and their required dependencies.
+
+This is one of the most common methods of installing dependencies for Python projects downloaded from GitHub.
+
+### Common Error: ModuleNotFoundError
+
+When running a Python script, you may occasionally encounter an error similar to:
+
+```text
+ModuleNotFoundError: No module named 'requests'
+```
+
+This generally indicates that a required Python module is not installed in the Python environment being used.
+
+In this example, the issue may be resolved by installing the missing package:
+
+```powershell
+python -m pip install requests
+```
+
+Then attempt to run the Python script again.
+
+Note that a module's name is not always identical to its package installation name. When available, follow the installation instructions provided by the software developer.
+
+### Important Considerations
+
+- Only install packages and run scripts from sources you trust.
+- Follow the installation instructions provided by the software developer.
+- Some Python programs require specific versions of Python or its packages.
+- You do not need to continuously update every installed package.
+- More advanced projects may recommend using virtual environments to isolate their dependencies.
+
+---
+
+## Quick Reference: Python and PowerShell Commands
+
+| Command | Purpose |
+|---|---|
+| `python --version` | Check the installed Python version |
+| `python -m pip --version` | Check the installed pip version |
+| `pwd` | Display the current folder location |
+| `dir` | List files and folders |
+| `cd "FolderPath"` | Navigate to another folder |
+| `cd ..` | Navigate to the parent folder |
+| `python test.py` | Execute a Python script |
+| `python -m pip install requests` | Install a Python package |
+| `python -m pip install requests pandas` | Install multiple packages |
+| `python -m pip list` | List installed packages |
+| `python -m pip show requests` | Display package information |
+| `python -m pip install --upgrade pip` | Update pip |
+| `python -m pip install --upgrade requests` | Update a package |
+| `python -m pip uninstall requests` | Uninstall a package |
+| `python -m pip install -r requirements.txt` | Install project dependencies |
+
+---
+
+## Congratulations!
+
+You have now learned how to:
+
+- Locate and use Windows PowerShell.
+- Download and install Python.
+- Verify your Python installation.
+- Navigate folders using PowerShell.
+- Execute Python scripts.
+- Install and manage Python packages.
+- Install dependencies using a requirements.txt file.
+
+These fundamental skills will allow you to run many existing Python programs without requiring prior programming experience.
+
+Python is a powerful and continuously evolving software ecosystem. You do not need to become a programmer to benefit from the tools that other developers have created.
+
+---
+
+## Important Note: Sharing Python Scripts and Email Security
+
+Python scripts (`.py` files) contain executable code. When Python is installed on a Windows computer, these files can be executed using Python and may also be launched by double-clicking them, depending on the Windows file association settings.
+
+Because Python scripts can execute commands, modify files, access data, and perform other operations, many email providers, corporate email systems, and institutional security systems may automatically block, remove, or quarantine `.py` attachments.
+
+This does not necessarily mean that the Python script is malicious. These restrictions are often part of standard cybersecurity policies.
+
+### Sharing Python Scripts Using ZIP Files
+
+Where permitted by your organization's security policies, Python scripts can be shared inside a compressed ZIP folder.
+
+Windows includes built-in functionality for creating ZIP files. No additional software is required.
+
+1. Locate the Python script or folder you wish to share.
+2. Right-click the file or folder.
+3. Select **Compress to ZIP file** or **Send to > Compressed (zipped) folder**, depending on your Windows version.
+4. Windows will create a `.zip` file containing the selected files.
+5. Share the ZIP file using an approved file-sharing method.
+
+The recipient can right-click the ZIP file and select **Extract All** to access its contents.
+
+Some email security systems also inspect ZIP files and may block archives containing executable scripts. If this occurs, consider using an approved file-sharing service or sharing a link to a GitHub repository.
+
+Do not attempt to circumvent organizational cybersecurity policies.
+
+### Python Script Safety
+
+- Only download and execute Python scripts from trusted sources.
+- Do not execute unexpected Python scripts received through email.
+- Review the documentation and source code when possible.
+- Avoid running Python scripts with administrator privileges unless necessary.
+- Remember that Python scripts can perform operations on your computer, just like other executable software.
+
+Python is a powerful tool, but executable code should always be handled responsibly.
+
+---
 
 ## Additional Resources
 
