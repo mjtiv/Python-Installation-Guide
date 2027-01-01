@@ -106,11 +106,21 @@ Visit the official Python website:
 
 **https://www.python.org/downloads/**
 
-<img src="Images/Python_Homepage.png" alt="Official Python download website" width="850">
+<img src="Images/Python_Homepage.png" alt="Official Python download website showing the standalone Windows installer option" width="850">
 
-The Python website provides installation options for Windows, macOS, and Linux.
+### Download the Standalone Windows Installer
 
-For this tutorial, select the appropriate Windows installation option.
+For this tutorial, we will use the traditional standalone Windows installer rather than the Python Install Manager.
+
+1. Locate the text immediately below the yellow **Download Python install manager** button.
+2. Click the Python version link next to **Or get the standalone installer for Python**.
+3. Save the installation file to your computer.
+
+**Important:** Select the standalone installer link, not the yellow Python Install Manager button.
+
+The Python version displayed in the screenshot is an example. The version available for download may change as new Python releases become available.
+
+If the standalone installer is not displayed, visit the [Python Releases for Windows](https://www.python.org/downloads/windows/) page to locate an appropriate installer, where available.
 
 ### Which Python Version Should I Install?
 
